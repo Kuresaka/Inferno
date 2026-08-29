@@ -14,7 +14,7 @@
 }
 .theme-list li a::after {
   content: "";
-  border: 1px dashed #9d9daf;
+  border: 1px dashed #b3b3b3;
   position: absolute;
   bottom: 1ch;
   left: 0;
@@ -30,7 +30,7 @@
   gap: 0.5rem;
 }
 .posts-list span.side-info {
-  color: #9d9daf;
+  color: #b3b3b3;
   flex-shrink: 0;
 }
 .posts-list a.post-title {

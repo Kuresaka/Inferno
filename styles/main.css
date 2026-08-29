@@ -20,14 +20,14 @@ body > header ul li {
 }
 body > header ul li a {
   text-decoration: none;
-  color: #9d9daf;
+  color: #b3b3b3;
 }
 hover-text {
   color: #000; /* 默认颜色 */
   transition: color 0.1s; /* 可选的颜色过渡效果 */
 }
 .hover-text:hover {
-  color: #2841bd;
+  color: #9b9b9d;
 /* 鼠标悬停颜色 */
 }
 .theme-list {
@@ -46,7 +46,7 @@ hover-text {
 }
 .theme-list li a::after {
   content: "";
-  border: 1px dashed #9d9daf;
+  border: 1px dashed #b3b3b3;
   position: absolute;
   bottom: 1ch;
   left: 0;
@@ -62,7 +62,7 @@ hover-text {
   gap: 0.5rem;
 }
 .posts-list span.side-info {
-  color: #9d9daf;
+  color: #b3b3b3;
   flex-shrink: 0;
 }
 .posts-list a.post-title {
@@ -94,7 +94,7 @@ nav.pagination {
   flex-wrap: nowrap;
   justify-content: space-between;
   margin: 1.5rem 0;
-  color: #9d9daf;
+  color: #b3b3b3;
   font-size: 0.9rem;
 }
 nav.pagination span {
@@ -119,7 +119,7 @@ nav.pagination span.next a::before {
   float: right;
 }
 nav.pagination a {
-  color: #9d9daf;
+  color: #b3b3b3;
   text-decoration: none;
   font-size: 0.9rem;
 }
@@ -128,16 +128,16 @@ nav.pagination a::before {
   top: -1.5px;
 }
 footer {
-  color: #9d9daf;
-  font-size: 10px;
+  color: #b3b3b3;
+  font-size: 0.7rem;
   text-align: center;
   margin-top: 1rem;
   margin-bottom: 1rem;
   padding: 1em 0 1em 0;
 }
 footer a {
-  color: #9d9daf;
-  text-decoration-color: #9d9daf;
+  color: #b3b3b3;
+  text-decoration-color: #b3b3b3;
   text-decoration-thickness: 1px;
   text-underline-position: auto;
 }
@@ -158,7 +158,7 @@ html {
 }
 body {
   color: #333;
-  font-family: Noto Serif, "Noto Serif SC", serif;
+  font-family: Noto Serif, serif;
   font-style: normal;
   font-optical-sizing: auto;
   font-size: 16px;
@@ -174,7 +174,7 @@ body {
 h1 {
   margin: 1px 0 1px;
   font-size: 24px;
-  color: #2841bd;
+  color: #9b9b9d;
 }
 h2 {
   font-size: 20px;
@@ -184,7 +184,7 @@ h3 {
   color: #737373;
 }
 a {
-  color: #2841bd;
+  color: #9b9b9d;
   text-decoration-color: #fafafa;
   text-decoration-thickness: 1px;
   text-underline-position: under;
@@ -194,7 +194,7 @@ blockquote {
   margin: 0;
   padding: 0 20px;
   border-style: solid;
-  border-color: #9d9daf;
+  border-color: #b3b3b3;
   border-width: 0;
   border-left-width: 2px;
   font-size: 14px;
@@ -240,7 +240,7 @@ kbd {
   margin: 0.2rem calc(0.3rem + 2px) 0 0.3rem;
   font-size: 0.8rem;
   font-family: "Cascadia Code", monospace;
-  box-shadow: 1.5px 1.5px #9d9daf;
+  box-shadow: 1.5px 1.5px #b3b3b3;
   display: inline-block;
   position: relative;
   top: -1.5px;
@@ -257,7 +257,7 @@ th {
 }
 th,
 td {
-  border: 1px solid #9d9daf;
+  border: 1px solid #b3b3b3;
   padding: 0.5rem;
 }
 div.video-container > iframe {
@@ -308,6 +308,6 @@ body {
   filter: none;
 }
 ::selection {
-  color: #2841bd;
+  color: #595959;
   background: #e6e6e6;
 }
