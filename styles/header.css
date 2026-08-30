@@ -30,3 +30,9 @@ hover-text {
   color: link-color;
 /* 鼠标悬停颜色 */
 }
+/* Alignment */
+.aligncenter {
+  clear: both;
+  display: block;
+  margin: auto;
+}

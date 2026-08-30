@@ -30,6 +30,11 @@ hover-text {
   color: #9b9b9d;
 /* 鼠标悬停颜色 */
 }
+.aligncenter {
+  clear: both;
+  display: block;
+  margin: auto;
+}
 .theme-list {
   margin: 0;
   padding: 0;
